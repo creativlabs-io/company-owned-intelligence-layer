@@ -1,4 +1,4 @@
-# The Owned Context Data Layer
+# The Company-Owned Intelligence Layer
 
 **A business's canonical truth, on infrastructure the business controls.**
 
@@ -12,9 +12,9 @@ When a judgment-class record passes its shelf life, the layer refuses to ground 
 
 ## Why a separate layer
 
-New AI tools land every week. Each one wants to hold your context for you, inside its own walls, on its own terms. String your business truth through enough tools and you become the context broker for your own company: re-explaining, re-uploading, re-correcting, forever.
+New AI tools land every week. Each one wants to hold what your business knows, inside its own walls, on its own terms. String your business truth through enough tools and you become the go-between for your own company: re-explaining, re-uploading, re-correcting, forever.
 
-The context data layer sits above the tools. Tools connect to it and read from it. When a tool dies or gets replaced, the truth doesn't move. It was never theirs.
+The intelligence layer sits above the tools. Tools connect to it and read from it. When a tool dies or gets replaced, the truth doesn't move. It was never theirs.
 
 ## The loop
 
@@ -56,9 +56,9 @@ This README makes the claims. The rest of the repo carries the evidence, which i
 
 The schema. The extraction method. The gate implementation. The security build. The delivery process. Those are the engagement, not the README.
 
-If you're a founder or operator and this is the thing you've been trying to name: [CreativLabs.io](https://creativlabs.io).
+If this is the thing you've been trying to name: [CreativLabs.io](https://creativlabs.io).
 
-Strategy first. Automation second. Sovereignty always.
+Stay Creativ.
 
 ---
 

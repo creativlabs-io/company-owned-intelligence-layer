@@ -1,6 +1,6 @@
 # What the layer sounds like
 
-Sample outputs from a context data layer, using an invented company (Meridian Freight Advisory) and invented data. Illustrative output based on live behavior; labels and field names are simplified, and every value below is fiction.
+Sample outputs from a company-owned intelligence layer, using an invented company (Meridian Freight Advisory) and invented data. Illustrative output based on live behavior; labels and field names are simplified, and every value below is fiction.
 
 ## 1. Ask it a question, get receipts
 
@@ -24,24 +24,24 @@ Query: `grounds "discount policy"`
 ```
 ground_state    | record                  | record date | note
 ----------------+-------------------------+-------------+----------------------------------
-REFUSED_STALE   | discount approval rule  | 2026-01-15  | judgment-class, 243 days unsigned
+REFUSED_STALE   | discount approval rule  | 2026-01-15  | judgment-class, 242 days unsigned
 GROUND          | rate card v3 (evidence) | 2026-05-30  | evidence stands; not judgment
 ```
 
-The discount rule went 243 days without a human re-signing it. So the layer will not ground an answer on it. No confident guess, no silent fallback. It names the record, names the age, and waits for a person.
+As of 2026-09-14, the discount rule went 242 days without a human re-signing it. So the layer will not ground an answer on it. No confident guess, no silent fallback. It names the record, names the age, and waits for a person.
 
 ## 3. The layer speaks first
 
 Twice a week, on a schedule, the layer writes its owner a brief without being asked:
 
 ```
-Meridian context layer - brief for 2026-09-14
-----------------------------------------------
+Meridian intelligence layer - brief for 2026-09-14
+--------------------------------------------------
 policy      | freshness thresholds live for all record classes
-attention   | 1 record refusing: discount approval rule (unsigned 243 days)
+attention   | 1 record refusing: discount approval rule (unsigned 242 days)
 pending     | 0 proposals waiting at the gate
 evidence    | 12 documents live, newest ingested 2026-09-02
-numbers     | week ending 2026-06-19: outreach 6, replies 2, calls held 1, proposals 1
+numbers     | STALE, week ending 2026-06-19: outreach 6, replies 2, calls held 1, proposals 1
 ```
 
 The brief makes drift visible without waiting for someone to remember to look.
